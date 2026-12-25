@@ -1,0 +1,12 @@
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+cache/
+*.log
+.env
+data/
+journal/
+*.xlsx
+*.ods
